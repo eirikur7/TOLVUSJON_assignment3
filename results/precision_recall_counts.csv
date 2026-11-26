@@ -1,0 +1,40 @@
+model,frame,correct,false,missed,note
+yolo26n,00,3,0,0,
+yolo26n,01,3,0,0,
+yolo26n,02,3,0,0,
+yolo26n,03,3,0,0,
+yolo26n,04,3,0,0,
+yolo26n,05,2,1,1,duplicate box on black mug; lying mug missed
+yolo26n,06,0,0,3,all three mugs lying on their side
+yolo26n,07,2,0,1,upside-down mug missed
+yolo26n,08,2,0,1,upside-down mug missed
+yolo26n,09,3,0,0,
+yolo26n,10,3,0,0,
+yolo26n,11,3,0,0,
+yolo26n,12,3,0,0,
+yolo26n,13,2,0,1,tilted mug in hand missed
+yolo26n,14,3,0,0,
+yolo26n,15,2,0,1,tilted mug in hand missed
+yolo26n,16,3,0,0,small box on partly hidden mug counted as correct
+yolo26n,17,3,0,0,
+yolo26n,18,3,0,0,
+yolo26n,19,3,0,0,
+yolo26n,20,3,0,0,
+yolo26s,00,3,1,0,duplicate box on black mug
+yolo26s,01,3,0,0,
+yolo26s,02,3,0,0,
+yolo26s,03,3,0,0,
+yolo26s,04,2,0,1,mug behind another mug missed
+yolo26s,05,2,0,1,mug held up missed
+yolo26s,06,2,0,1,mug held up missed
+yolo26s,07,3,1,0,duplicate box on pink mug
+yolo26s,08,2,0,1,lying mug missed
+yolo26s,09,1,0,2,two lying mugs missed (one labelled cell phone)
+yolo26s,10,3,0,0,
+yolo26s,11,3,1,0,extra cup box
+yolo26s,12,3,0,0,
+yolo26s,13,3,0,0,
+yolo26s,14,3,0,0,
+yolo26s,15,3,0,0,
+yolo26s,16,2,0,1,tilted mug in hand missed
+yolo26s,17,3,0,0,
