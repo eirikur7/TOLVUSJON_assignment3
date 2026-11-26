@@ -1,4 +1,5 @@
 # Assignment 3: Object detection with YOLO26
+Github: https://github.com/eirikur7/TOLVUSJON_assignment3.git
 
 **Code**
 - `export.py`: exports a YOLO model to ONNX with the tutorial's settings (run in a separate environment, `requirements-export.txt`).

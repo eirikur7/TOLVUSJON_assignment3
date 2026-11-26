@@ -4,6 +4,4 @@ __pycache__/
 *.pyc
 description.md
 archive/
-*.pt
-*.onnx
 dataset/
